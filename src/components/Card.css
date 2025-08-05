@@ -1,0 +1,59 @@
+.card_cont {
+  border: 2px solid red;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  border-radius: 1rem;
+  height: 80%;
+  width: 25%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.fp {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.fp h2 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+.fp p {
+  margin-bottom: 1rem;
+}
+
+.avatar {
+  width: 7rem;
+  background-color: black;
+  height: 7rem;
+  border-radius: 100%;
+}
+
+.holder {
+  width: 100%;
+  max-width: 80%;
+  height: 100%;
+  text-align: center;
+}
+
+.fp2 {
+  width: 100%;
+  height: 50%;
+
+  display: flex;
+  justify-content: center;
+}
